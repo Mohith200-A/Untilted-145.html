@@ -1,0 +1,17 @@
+<form id="fb">
+  <input id="n" placeholder="Name"><br>
+  <input id="c" placeholder="Course"><br>
+  <input id="r" type="number" min="1" max="5" placeholder="Rating"><br>
+  <textarea id="cm" placeholder="Comments"></textarea><br>
+  <input id="f" type="file"><br>
+  <button type="submit">Submit</button>
+</form>
+
+<script>
+fb.onsubmit = e=>{
+  e.preventDefault();
+  if(!n.value || !c.value || !r.value){ alert("Fill all fields"); return; }
+  console.log(n.value, c.value, r.value, cm.value, f.files[0]);
+  alert("Feedback Submitted!");
+};
+</script>
